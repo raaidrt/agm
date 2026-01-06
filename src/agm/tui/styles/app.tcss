@@ -1,0 +1,49 @@
+/* Main AGM application styles */
+
+Screen {
+    background: $surface;
+}
+
+Header {
+    dock: top;
+}
+
+Footer {
+    dock: bottom;
+}
+
+#main-container {
+    width: 100%;
+    height: 1fr;
+}
+
+#tree-container {
+    width: 100%;
+    height: 1fr;
+    padding: 1 2;
+}
+
+#agent-tree {
+    height: 1fr;
+    border: solid $primary;
+    padding: 1;
+    background: $panel;
+}
+
+#agent-tree:focus {
+    border: double $accent;
+}
+
+#empty-state {
+    width: 100%;
+    height: 1fr;
+    content-align: center middle;
+    display: none;
+}
+
+#status-bar {
+    dock: bottom;
+    height: 1;
+    background: $surface-darken-1;
+    padding: 0 1;
+}
